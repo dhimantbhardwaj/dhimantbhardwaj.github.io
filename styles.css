@@ -427,6 +427,8 @@ code { font: .88em var(--mono); }
 .experience-results dt { color: var(--muted); }
 .experience-results dd { margin: 0; font: 400 2.65rem/1.05 Georgia, serif; color: var(--accent); }
 .about-lead { font: 400 clamp(1.35rem, 2.1vw, 1.85rem)/1.35 Georgia, serif; }
+.about-photo { max-width: 15rem; margin-top: 1.25rem; }
+.hardware-result img, .achievement-photo img { object-fit: contain; }
 .skills { margin-block: 1.15rem 0; }
 .skills div {
   display: grid;
