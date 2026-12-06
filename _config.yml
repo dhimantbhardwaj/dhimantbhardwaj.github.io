@@ -1,0 +1,11 @@
+exclude:
+  - DESIGN.md
+  - PRODUCT.md
+  - README.md
+  - tools
+  - profile.webp
+  - "assets/*.webp.json"
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor

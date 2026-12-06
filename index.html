@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#080b12" />
-  <meta name="color-scheme" content="dark" />
-  <meta name="description" content="Dhimant Bhardwaj — B.Tech. AI & ML student at VIT Bhopal. Projects, open-source QA, certifications, and achievements." />
+  <meta name="theme-color" content="#fbfaf6" />
+  <meta name="color-scheme" content="light" />
+  <meta name="description" content="Dhimant Bhardwaj — B.Tech. AI & ML student at VIT Bhopal. Dual AWS certified. Projects, open-source QA, certifications, and achievements." />
   <meta name="author" content="Dhimant Bhardwaj" />
   <meta name="robots" content="index,follow" />
   <link rel="canonical" href="https://dhimantbhardwaj.me/" />
   <meta property="og:title" content="Dhimant Bhardwaj — AI & ML Portfolio" />
-  <meta property="og:description" content="AI & ML undergraduate at VIT Bhopal building practical software, AI workflows, and open-source QA solutions." />
+  <meta property="og:description" content="AI & ML undergraduate at VIT Bhopal building practical software, AI workflows, and open-source QA solutions. Dual AWS certified." />
   <meta property="og:type" content="website" />
   <meta property="og:image" content="https://dhimantbhardwaj.me/assets/dhimant-festival.webp" />
   <meta property="og:url" content="https://dhimantbhardwaj.me/" />
@@ -21,15 +21,14 @@
   <meta property="og:image:height" content="2016" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Dhimant Bhardwaj — AI &amp; ML Portfolio" />
-  <meta name="twitter:description" content="AI &amp; ML undergraduate at VIT Bhopal building practical software, AI workflows, and open-source QA solutions." />
+  <meta name="twitter:description" content="AI &amp; ML undergraduate at VIT Bhopal building practical software, AI workflows, and open-source QA solutions. Dual AWS certified." />
   <meta name="twitter:image" content="https://dhimantbhardwaj.me/assets/dhimant-festival.webp" />
   <meta name="twitter:image:alt" content="Dhimant Bhardwaj smiling in a black shirt" />
   <title>Dhimant Bhardwaj — AI & ML Portfolio</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&family=Source+Serif+4:wght@500;600;700&display=swap" rel="stylesheet" />
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preload" href="assets/fonts/bricolage-grotesque-700-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="styles.css" />
+  <script src="script.js" defer></script>
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -51,250 +50,270 @@
     }
   </script>
 </head>
+
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  <div class="noise"></div>
+  <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="arrow-right" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+    <symbol id="arrow-up-right" viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11"/></symbol>
+  </svg>
+
   <header class="site-header" id="top">
-    <a class="brand" href="#top" aria-label="Dhimant Bhardwaj home">
-      <span class="brand-mark">DB</span>
-      <span>Dhimant Bhardwaj</span>
-    </a>
-    <nav class="nav" id="primary-navigation" aria-label="Primary navigation">
-      <a href="#about">About</a>
-      <a href="#projects">Projects</a>
-      <a href="#experience">Experience</a>
-      <a href="#skills">Skills</a>
-      <a href="#contact">Contact</a>
-    </nav>
-    <a class="header-cta" href="resume.pdf" target="_blank" rel="noopener">View Resume <span>↗</span></a>
-    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-controls="primary-navigation" aria-expanded="false">☰</button>
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="Dhimant Bhardwaj home">
+        <span class="brand-mark" aria-hidden="true">DB</span>
+        <span>Dhimant Bhardwaj</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-controls="primary-navigation" aria-expanded="false" hidden>Menu</button>
+      <nav class="nav" id="primary-navigation" aria-label="Primary navigation">
+        <a href="#projects">Work</a>
+        <a href="#experience">Experience</a>
+        <a href="#about">About</a>
+        <a href="#credentials">Credentials</a>
+        <a href="#contact">Contact</a>
+        <a class="nav-resume" href="resume.pdf" target="_blank" rel="noopener">Résumé <svg class="icon" aria-hidden="true"><use href="#arrow-up-right"></use></svg></a>
+      </nav>
+    </div>
   </header>
 
-  <main id="main">
-    <section class="hero section-pad">
-      <div class="hero-grid">
-        <div class="hero-copy reveal">
-          <div class="eyebrow"><span class="status-dot"></span> AI &amp; ML Undergraduate · VIT Bhopal</div>
-          <h1>Building useful things with <span class="gradient-text">AI, code &amp; curiosity.</span></h1>
-          <p class="hero-lead">I’m Dhimant Bhardwaj — an AI &amp; ML student focused on Python, software engineering, data structures, cloud computing, and practical AI-assisted workflows.</p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=dhimantbhardwaj%40gmail.com&amp;su=Portfolio%20inquiry" target="_blank" rel="noopener noreferrer">Email me <span>↗</span></a>
-            <a class="button button-ghost" href="#projects">Explore my work <span>↓</span></a>
-            <a class="button button-ghost" href="resume.pdf" target="_blank" rel="noopener">View resume <span>↗</span></a>
-          </div>
-          <div class="social-row" aria-label="Social links">
-            <a href="https://github.com/dhimantbhardwaj" target="_blank" rel="noopener">GitHub</a>
-            <a href="https://linkedin.com/in/dhimantbhardwaj" target="_blank" rel="noopener">LinkedIn</a>
-            <a href="https://leetcode.com/u/dhimantbhardwaj" target="_blank" rel="noopener">LeetCode</a>
-            <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=dhimantbhardwaj%40gmail.com&amp;su=Portfolio%20inquiry" target="_blank" rel="noopener noreferrer">Email</a>
-          </div>
+  <main id="main" tabindex="-1">
+    <section class="hero wrap" aria-labelledby="name">
+      <div class="hero-copy">
+        <h1 id="name"><span>Dhimant</span> <span>Bhardwaj</span></h1>
+        <p class="hero-role">AI &amp; ML undergraduate <span>·</span> VIT Bhopal</p>
+        <p class="hero-lead">I build dashboards, benchmark ML models, and test engineering software. I’m AWS certified in cloud and AI.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">View work <svg class="icon" aria-hidden="true"><use href="#arrow-right"></use></svg></a>
+          <a class="button button-secondary" href="resume.pdf" target="_blank" rel="noopener">Résumé <svg class="icon" aria-hidden="true"><use href="#arrow-up-right"></use></svg></a>
         </div>
-
-        <div class="hero-card-wrap reveal delay-1">
-          <div class="hero-card profile-card">
-            <div class="card-topline"><span>PROFILE</span><span>DB</span></div>
-            <div class="portrait-wrap">
-              <img class="portrait" src="assets/dhimant-festival.webp" alt="Dhimant Bhardwaj smiling in a black shirt" width="1200" height="2016" fetchpriority="high" />
-              <div class="portrait-glow"></div>
-              <div class="portrait-caption">
-                <span>AI &amp; ML · VIT BHOPAL</span>
-                <strong>Dhimant Bhardwaj</strong>
-              </div>
-            </div>
-            <div class="card-meta">
-              <div>
-                <span class="meta-label">Degree</span>
-                <strong>B.Tech. AI &amp; ML</strong>
-              </div>
-              <div>
-                <span class="meta-label">CGPA</span>
-                <strong>8.70 / 10</strong>
-              </div>
-              <div>
-                <span class="meta-label">Graduation</span>
-                <strong>2028</strong>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="hero-stats reveal delay-2">
-        <a class="stat-link" href="https://leetcode.com/u/dhimantbhardwaj" target="_blank" rel="noopener" aria-label="View Dhimant's LeetCode profile"><strong>LeetCode</strong><span>View my DSA profile</span></a>
-        <div><strong>6</strong><span>End-to-end QA test suites</span></div>
-        <div><strong>3</strong><span>Reproducible upstream bug reports</span></div>
-        <div><strong>1st</strong><span>Place · Smart VIT Hackathon</span></div>
-      </div>
-    </section>
-
-    <section id="about" class="section section-pad">
-      <div class="section-heading reveal">
-        <div class="kicker">01 / ABOUT</div>
-        <h2>A builder who likes the details.</h2>
-      </div>
-      <div class="about-grid">
-        <div class="about-main reveal">
-          <p class="big-copy">I enjoy turning messy problems into structured, testable solutions — from open-source CAD/engineering software QA to AI-assisted content workflows and hands-on IoT prototypes.</p>
-          <p>I’m currently pursuing a B.Tech. in Artificial Intelligence &amp; Machine Learning at VIT Bhopal University, graduating in 2028. Alongside coursework, I’m building depth in Python, Java, C++, DSA, cloud computing, and practical software testing.</p>
-        </div>
-        <div class="about-facts reveal delay-1">
-          <div class="fact"><span>Current focus</span><strong>AI / ML · Software · Cloud</strong></div>
-          <div class="fact"><span>Strength</span><strong>Debugging &amp; diagnostics</strong></div>
-          <div class="fact"><span>Location</span><strong>VIT Bhopal, India</strong></div>
-          <div class="fact"><span>Open to</span><strong>Internships &amp; engineering projects</strong></div>
-        </div>
-      </div>
-    </section>
-
-    <section id="projects" class="section section-pad section-dark">
-      <div class="section-heading reveal">
-        <div class="kicker">02 / SELECTED WORK</div>
-        <h2>Projects with a purpose.</h2>
-        <p>Hands-on work across AI, automation, open-source QA, and hardware prototyping.</p>
-      </div>
-
-      <div class="project-grid">
-        <article class="project-card project-feature reveal">
-          <div class="project-index">01</div>
-          <div class="project-content">
-            <div class="tag-row"><span>Python</span><span>PySide6</span><span>PythonOCC</span><span>GitHub</span></div>
-            <h3>OsdagBridge Software QA &amp; Open-Source Bug Reporting</h3>
-            <p>Ran six structural and CAD verification suites across baseline and custom materials, repeat runs, boundary handling, and .osi YAML serialization.</p>
-            <p>Wrote three reproducible upstream bug reports with root-cause diagnostics and code-level fix recommendations.</p>
-            <div class="project-links">
-              <a class="text-link" href="https://github.com/osdag-admin/OsdagBridge" target="_blank" rel="noopener">Upstream project <span>↗</span></a>
-              <a class="text-link" href="https://github.com/search?q=author%3Adhimantbhardwaj&amp;type=issues" target="_blank" rel="noopener">Browse my reports <span>↗</span></a>
-            </div>
-          </div>
-        </article>
-
-        <article class="project-card reveal delay-1">
-          <div class="project-index">02</div>
-          <div class="project-content">
-            <div class="tag-row"><span>Arduino</span><span>Sensors</span><span>IoT</span><span>Hardware</span></div>
-            <h3>Automated Waste Segregation System</h3>
-            <p>Built a multi-sensor waste-sorting prototype with servo-driven mechanisms. I led hardware integration, calibration, power management, debugging, and iterative testing during a 24-hour hackathon.</p>
-            <div class="project-badge">1st place · Smart VIT Hackathon · 800+ participants</div>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section id="experience" class="section section-pad">
-      <div class="section-heading reveal">
-        <div class="kicker">03 / EXPERIENCE</div>
-        <h2>From idea to execution.</h2>
-      </div>
-      <div class="timeline reveal">
-        <div class="timeline-line"></div>
-        <article class="timeline-item">
-          <div class="timeline-marker"></div>
-          <div class="timeline-date">REMOTE · PAID INTERNSHIP</div>
-          <div class="timeline-main">
-            <h3>AI Content &amp; Workflow Intern</h3>
-            <p>Delivered 9 long-form videos and 22 short-form reels for YouTube and Instagram.</p>
-            <p>Handled scripting, branding, scheduling, AI voiceover production, and performance analytics using ChatGPT, ElevenLabs, Canva Pro, and DaVinci Resolve.</p>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section id="skills" class="section section-pad section-tinted">
-      <div class="section-heading reveal">
-        <div class="kicker">04 / SKILLS</div>
-        <h2>The current toolkit.</h2>
-      </div>
-      <div class="skill-layout">
-        <div class="skill-block reveal">
-          <h3>Languages</h3>
-          <div class="chips"><span>Python</span><span>Java</span><span>C++</span><span>SQL</span><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
-        </div>
-        <div class="skill-block reveal delay-1">
-          <h3>CS &amp; Engineering</h3>
-          <div class="chips"><span>Data Structures &amp; Algorithms</span><span>OOP</span><span>Operating Systems</span><span>Computer Networks</span><span>Software Testing &amp; QA</span></div>
-        </div>
-        <div class="skill-block reveal delay-2">
-          <h3>AI · Cloud · Data</h3>
-          <div class="chips"><span>AI &amp; ML Fundamentals</span><span>Generative AI</span><span>Data Analytics</span><span>AWS</span><span>Cloud Computing</span></div>
-        </div>
-        <div class="skill-block reveal delay-3">
-          <h3>Tools</h3>
-          <div class="chips"><span>Git</span><span>GitHub</span><span>Miniconda</span><span>PySide6</span><span>PythonOCC</span><span>VS Code</span><span>MongoDB</span><span>Canva Pro</span><span>DaVinci Resolve</span></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section-pad">
-      <div class="two-col">
-        <div class="mini-section reveal">
-          <div class="kicker">05 / EDUCATION</div>
-          <h2>Academic foundation.</h2>
-          <div class="edu-card">
-            <div class="edu-year">2024 — 2028</div>
-            <h3>VIT Bhopal University</h3>
-            <p>B.Tech. in Artificial Intelligence &amp; Machine Learning</p>
-            <strong>CGPA · 8.70 / 10</strong>
-          </div>
-          <div class="edu-card compact">
-            <div class="edu-year">2023</div>
-            <h3>Senior Secondary · CBSE XII</h3>
-            <p>PCM + Computer Science</p>
-            <strong>90.60% · Best 5</strong>
-          </div>
-          <div class="edu-card compact">
-            <div class="edu-year">2021</div>
-            <h3>Secondary · CBSE X</h3>
-            <strong>92.00%</strong>
-          </div>
-        </div>
-        <div class="mini-section reveal delay-1">
-          <div class="kicker">06 / CREDENTIALS</div>
-          <h2>Proof of learning.</h2>
-          <div class="credential-list">
-            <div>AWS Certified AI Practitioner</div>
-            <div>MongoDB Database Administrator Certified</div>
-            <div>NPTEL — Cloud Computing</div>
-            <div>NPTEL — Generative AI</div>
-            <div>Coursera — HTML, CSS, JavaScript for Web Dev</div>
-            <div>HackerRank — Python (Basic); Problem Solving (Basic &amp; Intermediate)</div>
-            <div>VIT Bhopal — Programming in Java; Fundamentals of AI &amp; ML; Computer Vision; MATLAB Bootcamp</div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section-pad section-dark achievements">
-      <div class="section-heading reveal">
-        <div class="kicker">07 / ACHIEVEMENTS</div>
-        <h2>Things I’m proud of.</h2>
-      </div>
-      <div class="achievement-grid">
-        <div class="achievement-card reveal"><span class="achievement-number">01</span><h3>1st Place</h3><p>Smart VIT Hackathon — ranked 1st among 800+ participants.</p></div>
-        <div class="achievement-card reveal delay-1"><span class="achievement-number">02</span><h3>1st Place</h3><p>CTRL + LOL (AdVITya’26) — week-long creative event by Stats-O-Locked Club, VIT Bhopal.</p></div>
-        <div class="achievement-card reveal delay-2"><span class="achievement-number">03</span><h3>DSA Practice</h3><p>Regular problem-solving practice on LeetCode across data structures and algorithms.</p></div>
-      </div>
-    </section>
-
-    <section id="contact" class="section section-pad contact-section">
-      <div class="contact-card reveal">
-        <div class="kicker">08 / LET’S CONNECT</div>
-        <h2>Have a project, internship, or interesting problem?</h2>
-        <p>I’m always happy to talk about AI, software, open source, cloud, or building something useful.</p>
-        <a class="contact-email" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=dhimantbhardwaj%40gmail.com&amp;su=Portfolio%20inquiry" target="_blank" rel="noopener noreferrer">dhimantbhardwaj@gmail.com <span>↗</span></a>
-        <div class="contact-links">
+        <div class="hero-links">
+          <a class="hero-credential" href="#credentials">AWS credentials</a>
           <a href="https://github.com/dhimantbhardwaj" target="_blank" rel="noopener">GitHub</a>
-          <a href="https://linkedin.com/in/dhimantbhardwaj" target="_blank" rel="noopener">LinkedIn</a>
-          <a href="https://leetcode.com/u/dhimantbhardwaj" target="_blank" rel="noopener">LeetCode</a>
-          <a href="resume.pdf" target="_blank" rel="noopener">Resume</a>
+          <a href="https://www.linkedin.com/in/dhimantbhardwaj/" target="_blank" rel="noopener">LinkedIn</a>
         </div>
+      </div>
+      <figure class="portrait">
+        <img src="assets/dhimant-festival.webp" alt="Dhimant Bhardwaj smiling in a black shirt" width="1200" height="2016" fetchpriority="high" />
+        <figcaption><span>B.Tech. AI &amp; ML</span><span>Class of 2028</span></figcaption>
+      </figure>
+    </section>
+
+    <nav class="work-index wrap" aria-label="Selected work at a glance">
+      <ul>
+        <li><a href="#trenddetect"><span><strong>TrendDetect</strong><small>Cloud dashboard · ML benchmark</small></span><svg class="icon" aria-hidden="true"><use href="#arrow-right"></use></svg></a></li>
+        <li><a href="#osdagbridge"><span><strong>OsdagBridge</strong><small>6 test suites · 3 public reports</small></span><svg class="icon" aria-hidden="true"><use href="#arrow-right"></use></svg></a></li>
+        <li><a href="#waste-sorter"><span><strong>Waste sorting prototype</strong><small>1st place · Smart VIT Hackathon</small></span><svg class="icon" aria-hidden="true"><use href="#arrow-right"></use></svg></a></li>
+      </ul>
+    </nav>
+
+    <section id="projects" class="section wrap" aria-labelledby="projects-heading">
+      <div class="section-heading">
+        <h2 id="projects-heading">Selected work</h2>
+        <p>Cloud analytics, open-source QA, and hardware prototyping.</p>
+      </div>
+
+      <article id="trenddetect" class="trend-project" aria-labelledby="trend-heading">
+        <div class="trend-copy">
+          <h3 id="trend-heading">TrendDetect</h3>
+          <p class="project-role">Stock analytics and forecasting</p>
+          <p>I led architecture and dashboard development for this team project and coordinated integration and deployment. The dashboard charts historical prices and moving averages, compares forecasts, and exports results to CSV.</p>
+          <p class="stack">React · TypeScript · Python · Cloudflare Workers</p>
+          <div class="project-links">
+            <a class="text-link" href="https://trenddetect.trenddetect-dhimant.workers.dev/" target="_blank" rel="noopener">Open live demo <svg class="icon" aria-hidden="true"><use href="#arrow-up-right"></use></svg></a>
+            <a class="text-link" href="https://github.com/dhimantbhardwaj/TrendDetect" target="_blank" rel="noopener">View repository <svg class="icon" aria-hidden="true"><use href="#arrow-up-right"></use></svg></a>
+          </div>
+        </div>
+        <figure class="project-evidence trend-evidence">
+          <img src="assets/trenddetect-dashboard.webp" alt="TrendDetect AAPL chart showing daily closing prices, two moving averages, and the train–test boundary" width="1201" height="503" loading="lazy" decoding="async" />
+          <figcaption><span>Live dashboard · AAPL training and test split</span><a href="assets/trenddetect-dashboard.webp" target="_blank" rel="noopener">Full-size image <span class="visually-hidden">(opens in a new tab)</span><svg class="icon" aria-hidden="true"><use href="#arrow-up-right"></use></svg></a></figcaption>
+        </figure>
+        <div class="benchmark-note">
+          <h4>What the benchmark showed</h4>
+          <div>
+            <p><strong>The previous close had the lowest error across all four stocks.</strong> Both MAE and RMSE favored the persistence baseline in the recorded raw-price results.</p>
+            <p>The web dashboard uses a chronological 80/20 holdout. Separate Python experiments compare Linear Regression and Random Forest using expanding time-series folds.</p>
+          </div>
+          <a class="text-link" href="https://github.com/dhimantbhardwaj/TrendDetect/blob/main/ml/benchmark_results.json" target="_blank" rel="noopener">Read benchmark results <svg class="icon" aria-hidden="true"><use href="#arrow-up-right"></use></svg></a>
+        </div>
+      </article>
+
+      <article id="osdagbridge" class="qa-project" aria-labelledby="osdag-heading">
+        <div class="qa-copy">
+          <div>
+            <h3 id="osdag-heading">OsdagBridge</h3>
+            <p class="project-role">Open-source software QA</p>
+            <p class="stack">Python · PySide6 · PythonOCC · GitHub</p>
+            <a class="text-link" href="https://github.com/osdag-admin/OsdagBridge" target="_blank" rel="noopener">Upstream project <svg class="icon" aria-hidden="true"><use href="#arrow-up-right"></use></svg></a>
+          </div>
+          <div>
+            <p>I tested structural and CAD behavior across baseline and custom materials, repeat runs, boundary handling, and saved <code>.osi</code> project files serialized as YAML.</p>
+            <p>Across six end-to-end suites, I isolated three reproducible defects. My reports included root-cause diagnostics and code-level fix recommendations.</p>
+          </div>
+        </div>
+        <figure class="project-evidence">
+          <a class="evidence-preview" href="https://github.com/Nidhikhare12/OsdagBridge/issues/198" target="_blank" rel="noopener"><img src="assets/osdagbridge-skew-qa.webp" alt="Open report #198: the OsdagBridge CAD viewport shows an unskewed bridge deck with the input set to 15 degrees" width="1170" height="609" loading="lazy" decoding="async" /></a>
+          <figcaption>Report #198 shows the saved 15° skew angle and the orthogonal deck rendered in CAD.</figcaption>
+        </figure>
+
+        <div class="issue-log">
+          <h4>Published issue reports</h4>
+          <ul>
+            <li><a href="https://github.com/Nidhikhare12/OsdagBridge/issues/198" target="_blank" rel="noopener"><span class="issue-id">#198</span><span>CAD viewport ignores nonzero skew angles</span><svg class="icon" aria-hidden="true"><use href="#arrow-up-right"></use></svg></a></li>
+            <li><a href="https://github.com/Nidhikhare12/OsdagBridge/issues/197" target="_blank" rel="noopener"><span class="issue-id">#197</span><span>Custom mode adds a ghost girder key and drops a stiffener setting</span><svg class="icon" aria-hidden="true"><use href="#arrow-up-right"></use></svg></a></li>
+            <li><a href="https://github.com/Nidhikhare12/OsdagBridge/issues/199" target="_blank" rel="noopener"><span class="issue-id">#199</span><span>Reloading a saved project retains stale settings</span><svg class="icon" aria-hidden="true"><use href="#arrow-up-right"></use></svg></a></li>
+          </ul>
+          <a class="text-link" href="https://github.com/search?q=author%3Adhimantbhardwaj&amp;type=issues" target="_blank" rel="noopener">All my GitHub reports <svg class="icon" aria-hidden="true"><use href="#arrow-up-right"></use></svg></a>
+        </div>
+      </article>
+
+      <article id="waste-sorter" class="hardware-project" aria-labelledby="hardware-heading">
+        <div class="hardware-copy">
+          <h3 id="hardware-heading">Automated Waste Segregation System</h3>
+          <p>Our team built an Arduino-based sorter with multiple sensors and servo-driven mechanisms. I integrated and wired components, calibrated sensors, and debugged servo and power issues during the 24-hour hackathon.</p>
+          <p class="stack">Arduino · Sensors · Servos · IoT</p>
+        </div>
+        <div class="hardware-result">
+          <figure class="project-evidence">
+            <img src="assets/svh-team-awards.webp" alt="The Smart VIT Hackathon team displaying its trophy and a certificate of achievement" width="487" height="242" loading="lazy" decoding="async" />
+            <figcaption>Smart VIT Hackathon · Team trophy and certificate</figcaption>
+          </figure>
+        </div>
+        <figure class="hardware-flow">
+          <figcaption>Prototype signal flow</figcaption>
+          <ol>
+            <li><strong>Sensor inputs</strong><span>Detect waste properties</span></li>
+            <li><strong>Arduino control</strong><span>Read sensor signals</span></li>
+            <li><strong>Servo actuation</strong><span>Move the sorting mechanism</span></li>
+          </ol>
+        </figure>
+      </article>
+    </section>
+
+    <section id="experience" class="experience section" aria-labelledby="experience-heading">
+      <div class="wrap experience-grid">
+        <div>
+          <h2 id="experience-heading">Experience</h2>
+          <p class="project-role">Remote · Paid · 2 months</p>
+        </div>
+        <article>
+          <h3>AI Content &amp; Workflow Intern</h3>
+          <dl class="experience-results">
+            <div><dt>Long-form YouTube videos</dt><dd>9</dd></div>
+            <div><dt>Short-form Instagram reels</dt><dd>22</dd></div>
+          </dl>
+          <p>I handled scripting, branding, scheduling, AI voiceover production, and performance analytics.</p>
+          <p class="stack">ChatGPT · ElevenLabs · Canva Pro · DaVinci Resolve</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="section wrap about" aria-labelledby="about-heading">
+      <div>
+        <h2 id="about-heading">About</h2>
+        <p class="about-lead">I like the part where you have to find out why something didn’t work.</p>
+        <p>I’m pursuing a B.Tech. in Computer Science and Engineering, specializing in Artificial Intelligence &amp; Machine Learning at VIT Bhopal University. Alongside coursework, I’m building depth in data structures, cloud computing, and software testing.</p>
+        <p>Debugging and diagnostics are a strength. I’m open to internships and engineering projects.</p>
+      </div>
+      <div id="skills">
+        <h3>Technical toolkit</h3>
+        <dl class="skills">
+          <div><dt>Languages</dt><dd>Python, Java, C++, SQL, JavaScript, TypeScript, HTML, CSS</dd></div>
+          <div><dt>CS &amp; engineering</dt><dd>Data structures &amp; algorithms, OOP, operating systems, computer networks, software testing &amp; QA</dd></div>
+          <div><dt>AI, cloud &amp; data</dt><dd>AI &amp; ML fundamentals, generative AI, data analytics, AWS, Cloudflare Workers, MongoDB</dd></div>
+          <div><dt>Frameworks &amp; tools</dt><dd>React, Vite, Vitest, Git, GitHub, PySide6, PythonOCC, Miniconda, VS Code, Canva Pro, DaVinci Resolve</dd></div>
+        </dl>
+        <p>Regular data structures and algorithms practice on <a class="text-link" href="https://leetcode.com/u/dhimantbhardwaj/" target="_blank" rel="noopener">LeetCode <svg class="icon" aria-hidden="true"><use href="#arrow-up-right"></use></svg></a></p>
+      </div>
+    </section>
+
+    <section id="credentials" class="credentials section" aria-labelledby="credentials-heading">
+      <div class="wrap">
+        <div class="section-heading">
+          <h2 id="credentials-heading">Credentials</h2>
+          <p>Dual AWS certified in cloud and AI.</p>
+        </div>
+        <ul class="aws-certifications">
+          <li>
+            <img class="aws-badge" src="assets/aws-cloud-practitioner.webp" alt="" width="282" height="282" loading="lazy" decoding="async" />
+            <div><h3>AWS Certified Cloud Practitioner</h3><p>CLF-C02</p><span>Issued <time datetime="2026-11-30">November 30, 2026</time></span></div>
+            <details class="credential-proof">
+              <summary>Cloud Practitioner verification</summary>
+              <p>Valid through November 30, 2029. Enter validation number <code>b55b8b0ecbce4ab6a3f5955aa315d29f</code> in the AWS verifier.</p>
+              <a class="text-link" href="https://aws.amazon.com/verification" target="_blank" rel="noopener">Open AWS verifier <svg class="icon" aria-hidden="true"><use href="#arrow-up-right"></use></svg></a>
+            </details>
+          </li>
+          <li>
+            <img class="aws-badge" src="assets/aws-ai-practitioner.webp" alt="" width="304" height="304" loading="lazy" decoding="async" />
+            <div><h3>AWS Certified AI Practitioner</h3><p>AIF-C01</p><span>Issued <time datetime="2026-07-07">July 7, 2026</time></span></div>
+            <details class="credential-proof">
+              <summary>AI Practitioner verification</summary>
+              <p>Valid through July 7, 2029. Enter validation number <code>bb1af56032cb485c9219367d749c30e8</code> in the AWS verifier.</p>
+              <a class="text-link" href="https://aws.amazon.com/verification" target="_blank" rel="noopener">Open AWS verifier <svg class="icon" aria-hidden="true"><use href="#arrow-up-right"></use></svg></a>
+            </details>
+          </li>
+        </ul>
+
+        <div class="qualifications">
+          <div>
+            <h3>Education</h3>
+            <ul class="record-list">
+              <li><strong>VIT Bhopal University</strong><span>B.Tech. Computer Science and Engineering (AI &amp; ML)<br />2024–2028 (expected) · CGPA 8.70 / 10</span></li>
+              <li><strong>Senior Secondary · CBSE XII</strong><span>PCM + Computer Science · 2023 · 90.60% (Best 5)</span></li>
+              <li><strong>Secondary · CBSE X</strong><span>2021 · 92.00%</span></li>
+            </ul>
+          </div>
+          <div>
+            <h3>Additional certifications</h3>
+            <ul class="record-list">
+              <li>MongoDB Database Administrator Certified</li>
+              <li><strong>Oracle Cloud Infrastructure</strong><span>Certified Foundations Associate</span></li>
+              <li><strong>NPTEL</strong><span>Cloud Computing, Generative AI</span></li>
+              <li><strong>Coursera</strong><span>HTML, CSS, JavaScript for Web Dev</span></li>
+              <li><strong>HackerRank</strong><span>Python (Basic), Problem Solving (Basic &amp; Intermediate)</span></li>
+              <li><strong>VIT Bhopal</strong><span>Programming in Java, Fundamentals of AI &amp; ML, Computer Vision, MATLAB Bootcamp</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap achievements" aria-labelledby="achievements-heading">
+      <div>
+        <h2 id="achievements-heading">Achievements</h2>
+        <ul class="record-list">
+          <li class="achievement-feature"><strong>1st place</strong><span>Smart VIT Hackathon · Team win at a hackathon with 800+ participants.</span></li>
+          <li><strong>1st place · CTRL + LOL (AdVITya’26)</strong><span>Week-long creative event by Stats-O-Locked Club, VIT Bhopal.</span><a class="text-link" href="https://www.linkedin.com/company/stats-o-locked-club" target="_blank" rel="noopener">See organizer’s updates <svg class="icon" aria-hidden="true"><use href="#arrow-up-right"></use></svg></a></li>
+        </ul>
+      </div>
+      <figure class="project-evidence achievement-photo">
+        <img src="assets/svh-dhimant-award.webp" alt="Dhimant holding the Smart VIT Hackathon trophy and certificate" width="672" height="584" loading="lazy" decoding="async" />
+        <figcaption>With our team’s Smart VIT Hackathon award.</figcaption>
+      </figure>
+    </section>
+
+    <section id="contact" class="contact section" aria-labelledby="contact-heading">
+      <div class="wrap contact-grid">
+        <div>
+          <h2 id="contact-heading">Get in touch</h2>
+          <p>I’m open to internships and engineering projects in AI, software, open source, and cloud.</p>
+          <a class="contact-email" href="mailto:dhimantbhardwaj@gmail.com">dhimantbhardwaj@gmail.com <svg class="icon" aria-hidden="true"><use href="#arrow-up-right"></use></svg></a>
+          <a class="text-link gmail-link" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=dhimantbhardwaj%40gmail.com&amp;su=Portfolio%20inquiry" target="_blank" rel="noopener noreferrer">Compose in Gmail <svg class="icon" aria-hidden="true"><use href="#arrow-up-right"></use></svg></a>
+        </div>
+        <ul class="contact-links">
+          <li><a href="https://github.com/dhimantbhardwaj" target="_blank" rel="noopener">GitHub <svg class="icon" aria-hidden="true"><use href="#arrow-up-right"></use></svg></a></li>
+          <li><a href="https://www.linkedin.com/in/dhimantbhardwaj/" target="_blank" rel="noopener">LinkedIn <svg class="icon" aria-hidden="true"><use href="#arrow-up-right"></use></svg></a></li>
+          <li><a href="https://leetcode.com/u/dhimantbhardwaj/" target="_blank" rel="noopener">LeetCode <svg class="icon" aria-hidden="true"><use href="#arrow-up-right"></use></svg></a></li>
+          <li><a href="resume.pdf" target="_blank" rel="noopener">Résumé <svg class="icon" aria-hidden="true"><use href="#arrow-up-right"></use></svg></a></li>
+        </ul>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div>© <span id="year"></span> Dhimant Bhardwaj</div>
-    <a href="#top">Back to top ↑</a>
+    <div class="wrap footer-inner">
+      <span>© <span id="year">2026</span> Dhimant Bhardwaj</span>
+      <a href="#top">Back to top</a>
+    </div>
   </footer>
-
-  <script src="script.js"></script>
 </body>
 </html>

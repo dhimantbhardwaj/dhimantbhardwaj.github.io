@@ -5,10 +5,14 @@ Static portfolio website for Dhimant Bhardwaj.
 ## Files
 - `index.html` — portfolio content and structure
 - `styles.css` — responsive visual design
-- `script.js` — navigation + reveal animations
+- `script.js` — responsive navigation and keyboard focus
 - `resume.pdf` — resume download
 - `assets/dhimant-festival.webp` — optimized profile image
 - `tools/check_site.py` — local link, image-alt, and sitemap checks
+
+## Preview locally
+
+Run `python -m http.server 8000 --bind 127.0.0.1` from the repository root, then open `http://127.0.0.1:8000/` in Chrome. Stop the server with Ctrl+C.
 
 ## Deploy with GitHub Pages
 1. Push the site files to the `main` branch of the repository.
